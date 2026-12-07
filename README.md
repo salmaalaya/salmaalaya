@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/alaya-salmaa2470b225"><img src="https://img.shields.io/badge/LinkedIn-551A22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/alaya-salma-a2470b225"><img src="https://img.shields.io/badge/LinkedIn-551A22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:salmaalaya2002@gmail.com"><img src="https://img.shields.io/badge/Email-B54B47?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Tunis%2C%20Tunisia-171414?style=for-the-badge&logo=googlemaps&logoColor=E9AB93" alt="Tunis, Tunisia"/>
 
@@ -147,7 +147,7 @@ languages:   [Arabic (native), French, English, German (basics)]
 
 <div align="center">
 
-**📫 Have a PFE topic in GenAI or AI agents?** [Write to me](mailto:salmaalaya2002@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/alaya-salmaa2470b225).
+**📫 Have a PFE topic in GenAI or AI agents?** [Write to me](mailto:salmaalaya2002@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/alaya-salma-a2470b225).
 
 <img src="assets/footer.svg" width="100%" alt="The LLM writes, code decides."/>
 
