@@ -80,7 +80,30 @@ languages:   [Arabic (native), French, English, German (basics)]
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,docker,sklearn,pytorch,mysql,java,spring,git,githubactions&perline=12" alt="Tech stack"/>
+  <b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,ts,js,php,html,css&perline=10" alt="Languages"/>
+</p>
+
+<p align="center">
+  <b>Frameworks</b><br/>
+  <img src="https://skillicons.dev/icons?i=spring,dotnet,angular,react,nodejs,express,fastapi,flask,django,symfony&perline=10" alt="Frameworks"/>
+</p>
+
+<p align="center">
+  <b>Databases · DevOps</b><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,kubernetes,jenkins,linux,bash,git,githubactions&perline=10" alt="Databases and DevOps"/>
+</p>
+
+<p align="center">
+  <b>Data & BI</b><br/>
+  <img src="https://img.shields.io/badge/Pandas-E9AB93?style=flat-square&logo=pandas&logoColor=171414" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-E9AB93?style=flat-square&logo=numpy&logoColor=171414" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Jupyter-E9AB93?style=flat-square&logo=jupyter&logoColor=171414" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/scikit--learn-E9AB93?style=flat-square&logo=scikitlearn&logoColor=171414" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/PyTorch-E9AB93?style=flat-square&logo=pytorch&logoColor=171414" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Power%20BI-E9AB93?style=flat-square&logo=powerbi&logoColor=171414" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Tableau-E9AB93?style=flat-square&logo=tableau&logoColor=171414" alt="Tableau"/>
+  <img src="https://img.shields.io/badge/Oracle-E9AB93?style=flat-square&logo=oracle&logoColor=171414" alt="Oracle"/>
 </p>
 
 <p align="center">
@@ -93,7 +116,10 @@ languages:   [Arabic (native), French, English, German (basics)]
   <img src="https://img.shields.io/badge/Qdrant-551A22?style=flat-square" alt="Qdrant"/>
   <img src="https://img.shields.io/badge/FAISS-551A22?style=flat-square" alt="FAISS"/>
   <img src="https://img.shields.io/badge/Hugging%20Face-551A22?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
-  <br/><b>Evaluation & ML</b><br/>
+</p>
+
+<p align="center">
+  <b>Evaluation & ML</b><br/>
   <img src="https://img.shields.io/badge/LLM--as--judge-B54B47?style=flat-square" alt="LLM-as-judge"/>
   <img src="https://img.shields.io/badge/NLI-B54B47?style=flat-square" alt="NLI"/>
   <img src="https://img.shields.io/badge/Hit%40k%20%C2%B7%20MRR-B54B47?style=flat-square" alt="Hit@k MRR"/>
