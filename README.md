@@ -1,84 +1,129 @@
-# Salma Alaya
+<div align="center">
 
-**AI & Data Science engineering student at [ESPRIT](https://esprit.tn), Tunis.** I build AI systems that are useful *and* trustworthy: multi-agent pipelines, RAG assistants with guardrails, and ML models measured on real benchmarks.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171414,55:551A22,100:B54B47&height=190&section=header&text=Salma%20Alaya&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20and%20Data%20Science%20Engineering%20Student%20%C2%B7%20GenAI%20%C2%B7%20AI%20Agents%20%C2%B7%20ML&descSize=18&descAlignY=58" width="100%" alt="Salma Alaya"/>
 
-🎯 **Open to a final-year internship (PFE) from early 2027** in Generative AI, AI agents or Machine Learning.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E9AB93&center=true&vCenter=true&width=640&lines=Building+trustworthy+multi-agent+AI+systems;RAG+%C2%B7+Guardrails+%C2%B7+LLM+evaluation;The+LLM+writes%2C+code+decides;Open+to+a+PFE+internship+%E2%80%94+early+2027" alt="Typing intro"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Salma%20Alaya-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alaya-salmaa2470b225)
-[![Email](https://img.shields.io/badge/Email-salmaalaya2002%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:salmaalaya2002@gmail.com)
-![NVIDIA DLI](https://img.shields.io/badge/NVIDIA%20DLI-Certified-76B900?logo=nvidia&logoColor=white)
-![AWS Academy](https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-FF9900?logo=amazonaws&logoColor=white)
+<br/>
+
+<a href="https://www.linkedin.com/in/alaya-salmaa2470b225"><img src="https://img.shields.io/badge/LinkedIn-551A22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:salmaalaya2002@gmail.com"><img src="https://img.shields.io/badge/Email-B54B47?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Tunis%2C%20Tunisia-171414?style=for-the-badge&logo=googlemaps&logoColor=E9AB93" alt="Tunis, Tunisia"/>
+<img src="https://img.shields.io/badge/Open%20to%20PFE-2027-E9AB93?style=for-the-badge&labelColor=551A22" alt="Open to PFE 2027"/>
+
+</div>
 
 ---
 
-## 🚀 Featured projects
+### 👩‍💻 About me
+
+```yaml
+name:        Salma Alaya
+role:        AI & Data Science Engineering Student
+school:      ESPRIT, Tunis
+focus:       [Generative AI, AI agents, RAG, LLM evaluation, Machine Learning]
+principle:   "The LLM writes, code decides."
+looking_for: PFE internship from early 2027 (GenAI · AI agents · ML)
+languages:   [Arabic (native), French, English, German (basics)]
+```
+
+---
+
+### 🚀 Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/salmaalaya/agentic-testing-framework"><img src="assets/agentic-testing-framework.png" alt="Agentic Testing Framework"></a>
-      <br><b>Agentic Testing Framework</b> · <i>internship @ Value</i><br>
-      4 local LLM agents generate, run and judge 73 test scenarios against a chatbot over API, Web and Mobile. Hallucinations caught twice (LLM-as-judge + NLI), regressions detected between versions.
+      <a href="https://github.com/salmaalaya/agentic-testing-framework"><img src="assets/agentic-testing-framework.png" alt="Agentic Testing Framework"/></a>
+      <p><b>🧪 Agentic Testing Framework</b> · <sub>internship @ Value</sub><br/>
+      4 local LLM agents generate, run and judge 73 test scenarios against a chatbot over API, Web and Mobile, with dual hallucination detection and regression tracking.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/salmaalaya/dermassist"><img src="assets/dermassist.png" alt="DermAssist"></a>
-      <br><b>DermAssist</b> · <i>team project</i><br>
-      6 agents in n8n turn a skin photo into a cited orientation report, never a diagnosis. RAG on Qdrant: <b>Hit@5 = 0.95, MRR = 0.74</b>; cross-lingual bias fixed (0.30 → 0.90); 8/8 adversarial scenarios handled safely.
+      <a href="https://github.com/salmaalaya/dermassist"><img src="assets/dermassist.png" alt="DermAssist"/></a>
+      <p><b>🩺 DermAssist</b> · <sub>team project</sub><br/>
+      6 agents in n8n turn a skin photo into a cited orientation report, never a diagnosis. <b>Hit@5 = 0.95</b>, <b>MRR = 0.74</b>, 8/8 adversarial scenarios handled safely.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/salmaalaya/CallVerse"><img src="assets/callverse.png" alt="CallVerse"></a>
-      <br><b>CallVerse</b> · <i>integrated project</i><br>
-      Digital twin of a customer relationship center: 4 agents reused across banking, e-commerce and telecom. RAG (MiniLM + FAISS), ML + SHAP, RL staffing. The LLM never computes a score: code checks its answers.
+      <a href="https://github.com/salmaalaya/CallVerse"><img src="assets/callverse.png" alt="CallVerse"/></a>
+      <p><b>📞 CallVerse</b> · <sub>integrated project</sub><br/>
+      Digital twin of a customer relationship center: 4 agents reused across banking, e-commerce and telecom, with RAG, SHAP and RL staffing.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/salmaalaya/sinistres-app"><img src="assets/sinistres-app.png" alt="Sinistres BIAT"></a>
-      <br><b>Sinistres BIAT</b> · <i>internship @ Assurances BIAT</i><br>
-      BI & AI platform for insurance claims. NL → SQL assistant, <b>read-only by design</b>. Claim-duration model <b>R² = 0.48 (−37 % MAE vs baseline)</b>, process mining, 42 tests + CI.
+      <a href="https://github.com/salmaalaya/sinistres-app"><img src="assets/sinistres-app.png" alt="Sinistres BIAT"/></a>
+      <p><b>📊 Sinistres BIAT</b> · <sub>internship @ Assurances BIAT</sub><br/>
+      BI & AI claims platform with a <b>read-only</b> NL → SQL assistant. Duration model <b>R² = 0.48</b> (−37 % MAE vs baseline), 42 tests + CI.</p>
     </td>
   </tr>
 </table>
 
-Also: **[EstateMind](https://github.com/manarzh1/Esprit-PIDS-4DS5-2026-EstateMind)** (team): Tunisian real-estate analysis, 5,000+ listings scraped, SARIMA price forecasting.
+<sub>➕ Also: <a href="https://github.com/manarzh1/Esprit-PIDS-4DS5-2026-EstateMind"><b>EstateMind</b></a> (team): Tunisian real-estate analysis, 5,000+ listings scraped, SARIMA price forecasting.</sub>
 
 ---
 
-## 🧭 How I build AI
+### 🧭 How I build AI
 
-- **The LLM writes, code decides.** Scores, SQL permissions and actions are checked by deterministic code, not trusted to the model.
-- **Every answer is sourced or refused.** RAG with citations, guardrails, and a safe fallback when the model is unsure.
-- **Measured, not assumed.** Each project ships with its metrics (Hit@k, MRR, MAE, NLI, adversarial tests) and their limits.
-- **Safe by default.** Read-only database accounts, prompt-injection tests, no secrets or private data in the repos.
-
----
-
-## 🧠 Tech
-
-- **GenAI & agents:** Gemini, Llama, Mistral (Ollama, Groq) · OpenAI Swarm · LangChain · n8n · RAG (Qdrant, FAISS) · guardrails
-- **Evaluation:** LLM-as-judge · NLI · BLEU / ROUGE · Hit@k · MRR · adversarial & regression testing
-- **ML:** scikit-learn · XGBoost · Isolation Forest · SHAP · ARIMA / Prophet · PM4Py · RL (PPO, Q-learning)
-- **Engineering:** Python · SQL · FastAPI · React / TypeScript · Spring Boot · Docker · GitHub Actions · pytest
-
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/-n8n-EA4B71?logo=n8n&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">⚖️ <b>The LLM writes, code decides</b><br/><sub>Scores, SQL permissions and actions are checked by deterministic code, never trusted to the model.</sub></td>
+    <td width="50%" valign="top">📚 <b>Sourced or refused</b><br/><sub>RAG with citations, guardrails and a safe fallback when the model is unsure.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">📏 <b>Measured, not assumed</b><br/><sub>Every project ships with its metrics (Hit@k, MRR, MAE, NLI, adversarial tests) and their limits.</sub></td>
+    <td width="50%" valign="top">🔒 <b>Safe by default</b><br/><sub>Read-only database accounts, prompt-injection tests, no secrets or private data in the repos.</sub></td>
+  </tr>
+</table>
 
 ---
 
-## 💼 Experience
+### 🛠️ Tech stack
 
-| Role | Company | Dates |
-|---|---|---|
-| AI Engineering Intern: multi-agent testing of an LLM chatbot | Value | Jul – Sep 2026 |
-| Full-Stack & Data Intern: AI & BI claims platform on real data | Assurances BIAT | Jul – Aug 2026 |
-| IT (Networks) Intern | AVOCarbon | Jul – Aug 2025 |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,docker,sklearn,pytorch,mysql,java,spring,git,githubactions&perline=12" alt="Tech stack"/>
+</p>
 
-🗣️ Arabic (native) · French · English · German (basics)
+<p align="center">
+  <b>GenAI & agents</b><br/>
+  <img src="https://img.shields.io/badge/Ollama-551A22?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Gemini-551A22?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/LangChain-551A22?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/OpenAI%20Swarm-551A22?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Swarm"/>
+  <img src="https://img.shields.io/badge/n8n-551A22?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Qdrant-551A22?style=flat-square" alt="Qdrant"/>
+  <img src="https://img.shields.io/badge/FAISS-551A22?style=flat-square" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-551A22?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+  <br/><b>Evaluation & ML</b><br/>
+  <img src="https://img.shields.io/badge/LLM--as--judge-B54B47?style=flat-square" alt="LLM-as-judge"/>
+  <img src="https://img.shields.io/badge/NLI-B54B47?style=flat-square" alt="NLI"/>
+  <img src="https://img.shields.io/badge/Hit%40k%20%C2%B7%20MRR-B54B47?style=flat-square" alt="Hit@k MRR"/>
+  <img src="https://img.shields.io/badge/XGBoost-B54B47?style=flat-square" alt="XGBoost"/>
+  <img src="https://img.shields.io/badge/SHAP-B54B47?style=flat-square" alt="SHAP"/>
+  <img src="https://img.shields.io/badge/ARIMA%20%C2%B7%20Prophet-B54B47?style=flat-square" alt="ARIMA Prophet"/>
+  <img src="https://img.shields.io/badge/PM4Py-B54B47?style=flat-square" alt="PM4Py"/>
+  <img src="https://img.shields.io/badge/RL%20(PPO%2C%20Q--learning)-B54B47?style=flat-square" alt="RL"/>
+</p>
 
-📫 **Have a PFE topic in GenAI or agents?** [Write to me](mailto:salmaalaya2002@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/alaya-salmaa2470b225).
+---
+
+### 💼 Experience
+
+| | Role | Company | Period |
+|:-:|---|---|---|
+| 🤖 | **AI Engineering Intern**: multi-agent testing of an LLM chatbot | Value | Jul – Sep 2026 |
+| 📊 | **Full-Stack & Data Intern**: AI & BI claims platform on real data | Assurances BIAT | Jul – Aug 2026 |
+| 🌐 | **IT (Networks) Intern** | AVOCarbon | Jul – Aug 2025 |
+
+### 📜 Certifications
+
+<img src="https://img.shields.io/badge/NVIDIA%20DLI-Certified-E9AB93?style=flat-square&logo=nvidia&logoColor=white&labelColor=171414" alt="NVIDIA DLI"/> <img src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-E9AB93?style=flat-square&logo=amazonaws&logoColor=white&labelColor=171414" alt="AWS Academy"/>
+
+---
+
+<div align="center">
+
+**📫 Have a PFE topic in GenAI or AI agents?** [Write to me](mailto:salmaalaya2002@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/alaya-salmaa2470b225).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B54B47,45:551A22,100:171414&height=110&section=footer" width="100%" alt=""/>
+
+</div>
