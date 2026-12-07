@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171414,55:551A22,100:B54B47&height=190&section=header&text=Salma%20Alaya&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20and%20Data%20Science%20Engineering%20Student%20%C2%B7%20GenAI%20%C2%B7%20AI%20Agents%20%C2%B7%20ML&descSize=18&descAlignY=58" width="100%" alt="Salma Alaya"/>
+<img src="assets/header.svg" width="100%" alt="Salma Alaya, AI and Data Science Engineering student"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=E9AB93&center=true&vCenter=true&width=640&lines=Building+trustworthy+multi-agent+AI+systems;RAG+%C2%B7+Guardrails+%C2%B7+LLM+evaluation;The+LLM+writes%2C+code+decides;Open+to+a+PFE+internship+%E2%80%94+early+2027" alt="Typing intro"/>
 
@@ -9,7 +9,6 @@
 <a href="https://www.linkedin.com/in/alaya-salmaa2470b225"><img src="https://img.shields.io/badge/LinkedIn-551A22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:salmaalaya2002@gmail.com"><img src="https://img.shields.io/badge/Email-B54B47?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Tunis%2C%20Tunisia-171414?style=for-the-badge&logo=googlemaps&logoColor=E9AB93" alt="Tunis, Tunisia"/>
-<img src="https://img.shields.io/badge/Open%20to%20PFE-2027-E9AB93?style=for-the-badge&labelColor=551A22" alt="Open to PFE 2027"/>
 
 </div>
 
@@ -150,6 +149,6 @@ languages:   [Arabic (native), French, English, German (basics)]
 
 **📫 Have a PFE topic in GenAI or AI agents?** [Write to me](mailto:salmaalaya2002@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/alaya-salmaa2470b225).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B54B47,45:551A22,100:171414&height=110&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt="The LLM writes, code decides."/>
 
 </div>
