@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171414"/>
+      <stop offset="0.55" stop-color="#241416"/>
+      <stop offset="1" stop-color="#551A22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E9AB93"/>
+      <stop offset="1" stop-color="#B54B47"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#B54B47" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#B54B47" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#B0ACAB" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="22"/></clipPath>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .d1 { animation-delay: .4s } .d2 { animation-delay: .9s } .d3 { animation-delay: 1.5s } .d4 { animation-delay: 2.1s }
+      @keyframes pulse { 0%,100% { opacity: .55; transform: scale(1) } 50% { opacity: 1; transform: scale(1.35) } }
+      .flow { stroke-dasharray: 6 10; animation: flow 6s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -160 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <!-- agent network -->
+    <g stroke="#E9AB93" stroke-opacity="0.35" stroke-width="1.5" fill="none">
+      <line x1="820" y1="80"  x2="935" y2="140"/>
+      <line x1="935" y1="140" x2="1060" y2="90"/>
+      <line x1="935" y1="140" x2="900"  y2="235"/>
+      <line x1="935" y1="140" x2="1050" y2="210"/>
+      <line x1="820" y1="80"  x2="760"  y2="175"/>
+      <line x1="760" y1="175" x2="900"  y2="235"/>
+      <line x1="1060" y1="90" x2="1130" y2="160"/>
+      <line x1="1050" y1="210" x2="1130" y2="160"/>
+    </g>
+    <g stroke="url(#accent)" stroke-width="2" fill="none" class="flow">
+      <path d="M760 175 L820 80 L935 140 L1060 90 L1130 160"/>
+      <path d="M760 175 L900 235 L935 140 L1050 210"/>
+    </g>
+    <g>
+      <circle cx="935" cy="140" r="18" fill="#551A22" stroke="#E9AB93" stroke-width="2.5"/>
+      <circle cx="935" cy="140" r="7" fill="#E9AB93" class="pulse"/>
+      <circle cx="820" cy="80" r="9" fill="#B54B47" class="pulse d1"/>
+      <circle cx="1060" cy="90" r="9" fill="#B54B47" class="pulse d2"/>
+      <circle cx="900" cy="235" r="8" fill="#E9AB93" class="pulse d3"/>
+      <circle cx="1050" cy="210" r="8" fill="#E9AB93" class="pulse d4"/>
+      <circle cx="760" cy="175" r="6" fill="#B0ACAB" class="pulse d2"/>
+      <circle cx="1130" cy="160" r="6" fill="#B0ACAB" class="pulse d1"/>
+    </g>
+
+    <!-- text -->
+    <text x="70" y="88" class="t" font-size="15" font-weight="600" letter-spacing="4" fill="#E9AB93">AI &amp; DATA SCIENCE ENGINEERING · ESPRIT</text>
+    <text x="66" y="160" class="t" font-size="68" font-weight="700" fill="#FFFFFF">Salma Alaya</text>
+    <rect x="70" y="180" width="90" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="218" class="t" font-size="21" fill="#B0ACAB">Multi-agent systems · RAG · LLM evaluation · Machine Learning</text>
+
+    <rect x="70" y="240" width="232" height="34" rx="17" fill="#B54B47" fill-opacity="0.18" stroke="#E9AB93" stroke-width="1.5"/>
+    <circle cx="92" cy="257" r="5" fill="#E9AB93" class="pulse"/>
+    <text x="106" y="263" class="t" font-size="15" font-weight="600" fill="#E9AB93">Open to a PFE · early 2027</text>
+  </g>
+</svg>

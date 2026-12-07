@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#551A22"/>
+      <stop offset="0.5" stop-color="#241416"/>
+      <stop offset="1" stop-color="#171414"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B54B47" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E9AB93"/>
+      <stop offset="1" stop-color="#B54B47" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: .5 } 50% { opacity: 1 } }
+    </style>
+  </defs>
+  <rect width="1200" height="90" rx="18" fill="url(#bg)"/>
+  <rect x="300" y="0" width="600" height="2" fill="url(#accent)"/>
+  <circle cx="420" cy="45" r="4" fill="#E9AB93" class="pulse"/>
+  <circle cx="780" cy="45" r="4" fill="#E9AB93" class="pulse"/>
+  <text x="600" y="52" text-anchor="middle" class="t" font-size="19" font-style="italic" fill="#E9AB93">The LLM writes, code decides.</text>
+</svg>
