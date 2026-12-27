@@ -55,9 +55,14 @@ languages:   [Arabic (native), French, English, German (basics)]
       BI & AI claims platform with a <b>read-only</b> NL → SQL assistant. Duration model <b>R² = 0.48</b> (−37 % MAE vs baseline), 42 tests + CI.</p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/salmaalaya/TuniEstate"><img src="assets/tuniestate.png" width="50%" alt="TuniEstate"/></a>
+      <p><b>🏠 TuniEstate</b> · <sub>integrated project @ ESPRIT × Value, team of 6</sub><br/>
+      Explainable price estimates on 22k Tunisian listings, SARIMA forecasts for 24 governorates, BUY / HOLD / AVOID advice<br/>and a Neo4j legal graph of <b>967 rules</b> grounded in the Code des droits réels. Team repo: <a href="https://github.com/manarzh1/Esprit-PIDS-4DS5-2026-EstateMind">EstateMind</a>.</p>
+    </td>
+  </tr>
 </table>
-
-<sub>➕ Also: <a href="https://github.com/manarzh1/Esprit-PIDS-4DS5-2026-EstateMind"><b>EstateMind</b></a> (team): Tunisian real-estate analysis, 5,000+ listings scraped, SARIMA price forecasting.</sub>
 
 ---
 
@@ -114,6 +119,7 @@ languages:   [Arabic (native), French, English, German (basics)]
   <img src="https://img.shields.io/badge/n8n-551A22?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/Qdrant-551A22?style=flat-square" alt="Qdrant"/>
   <img src="https://img.shields.io/badge/FAISS-551A22?style=flat-square" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Neo4j-551A22?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j"/>
   <img src="https://img.shields.io/badge/Hugging%20Face-551A22?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face"/>
 </p>
 
@@ -124,7 +130,7 @@ languages:   [Arabic (native), French, English, German (basics)]
   <img src="https://img.shields.io/badge/Hit%40k%20%C2%B7%20MRR-B54B47?style=flat-square" alt="Hit@k MRR"/>
   <img src="https://img.shields.io/badge/XGBoost-B54B47?style=flat-square" alt="XGBoost"/>
   <img src="https://img.shields.io/badge/SHAP-B54B47?style=flat-square" alt="SHAP"/>
-  <img src="https://img.shields.io/badge/ARIMA%20%C2%B7%20Prophet-B54B47?style=flat-square" alt="ARIMA Prophet"/>
+  <img src="https://img.shields.io/badge/ARIMA%20%C2%B7%20SARIMA%20%C2%B7%20Prophet-B54B47?style=flat-square" alt="ARIMA SARIMA Prophet"/>
   <img src="https://img.shields.io/badge/PM4Py-B54B47?style=flat-square" alt="PM4Py"/>
   <img src="https://img.shields.io/badge/RL%20(PPO%2C%20Q--learning)-B54B47?style=flat-square" alt="RL"/>
 </p>
